@@ -7,5 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "langchain-core>=1.2.11",
     "langchain-google-genai>=4.2.0",
+    "langgraph>=1.0.8",
+    "langgraph-checkpoint-sqlite>=3.0.3",
     "python-dotenv>=1.2.1",
 ]
